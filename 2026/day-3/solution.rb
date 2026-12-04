@@ -44,7 +44,6 @@ def count_axis_alligned_and_rotated_squares
         d = [x1 - dy, y1 + dx]
       
       if POINT_SET.include?(c) && POINT_SET.include?(d)
-        puts "x1, y1: #{x1},#{y1}. x2, y2: #{x2},#{y2}"
         squares += 1
       end
     end
